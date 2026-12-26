@@ -24,6 +24,12 @@ A skill for Claude. It works with pasted or exported text, so no bot is required
 
 Unzip `discord-mod-handover.zip` into `~/.claude/skills/`.
 
+## What's new in 1.1.0
+
+- Reads text copied from Discord correctly, including grouped messages, server tags and edits
+- Marks exposed bot tokens and safety risks as urgent, and protects younger members' details
+- Output fits Discord: no tables, and long text is split at the 2,000-character limit
+
 ## Try it
 
 > Turn my notes into a handover for the next mod.
